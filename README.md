@@ -76,23 +76,6 @@ show running-config
 ping 192.168.1.1
 ```
 
-## Screenshots
-
-### Network Topology
-![Network Topology](screenshots/01-topology.png)
-
-### Ping Test
-![Ping Test](screenshots/02-ping.png)
-
-### Interface Status
-![Interface Status](screenshots/03-interface-status.png)
-
-### Administratively Down
-![Administratively Down](screenshots/04-admin-down.png)
-
-### Not Connected
-![Not Connected](screenshots/05-notconnect.png)
-
 ## Learning Outcomes
 
 - Understood basic Cisco switch configuration.
